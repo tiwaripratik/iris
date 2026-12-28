@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 
-app = FastAPI(title="Iris Flower Classification")
+app = FastAPI(title="Iris Classification")
 
 BASE_DIR = Path(__file__).resolve().parent
 
